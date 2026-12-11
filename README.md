@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Mango Leaf Disease Detection
 
 Image classification of mango leaf diseases with pretrained models from [timm](https://github.com/huggingface/pytorch-image-models), plus a Gradio app that returns the top-3 predicted diseases with confidence.
@@ -62,14 +61,3 @@ Deploy MobileNetV4 (fine-tune top-2 blocks). It reaches 99.50% test macro-F1, wi
 ```bash
 pip install -r requirements.txt
 python app.py
-```
-Then open the local link shown in the terminal and upload a leaf photo.
-
-## Reproduce
-Open the Colab notebook in `notebooks/` (T4 GPU) and run all cells from top to bottom.
-
-## Credits
-Dataset: MangoLeafBD on Mendeley Data. Models and training tools: timm, PyTorch. App: Gradio.
-=======
-# mango_leaf_disease_detection
->>>>>>> 0e5d2e55b5c6ce3152dd8f326db4f057e241b0d7
