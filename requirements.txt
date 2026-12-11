@@ -1,0 +1,5 @@
+torch
+torchvision
+timm==1.0.31
+gradio
+pillow

@@ -1,0 +1,5 @@
+Strategy,Trainable params (M),Val Acc (%),Val F1 (%),Train time (s)
+Unfreeze none (head only),0.01,100.0,100.0,23
+Last block,14.9,100.0,100.0,255
+Top blocks,18.37,99.83,99.83,263
+All layers,20.19,100.0,100.0,331
